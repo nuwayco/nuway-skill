@@ -32,6 +32,7 @@ curl -sS "https://ai.nuway.co/api/v1/external/team-members" -H "X-API-KEY: $NUWA
 ```
 
 Rules:
+
 - Never print, log or repeat the key.
 - Everything here is read-only except `POST /chat` (see "Test the AI").
 - Rows are large. Ask for `limit=10` to `20`, and page with `offset` only when the owner wants more.
@@ -60,6 +61,7 @@ Returns `{items, total, has_more}`. Useful fields per item: `lead_id`, `name`, `
 `GET /leads/{lead_id}`: one lead end to end (contact, scoring evidence, products, follow-ups).
 
 "Who should I call back today?":
+
 ```bash
 curl -sS "https://ai.nuway.co/api/v1/external/leads?needs_attention=true&sort=priority&limit=10" -H "X-API-KEY: $NUWAY_API_KEY"
 ```
