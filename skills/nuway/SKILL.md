@@ -20,7 +20,7 @@ NUWAY answers a business's phone calls, website chat, SMS, email, WhatsApp and I
 ## Setup
 
 1. A NUWAY account: https://app.nuway.co (paid plans; NUWAY bills chat messages and calls).
-2. API key: dashboard, Settings, API. It starts with `nwk_` and is shown once.
+2. API key: dashboard, Integration, API Key (https://app.nuway.co/api). It starts with `nwk_` and is shown once.
 3. Give it to OpenClaw as `NUWAY_API_KEY` (or `skills.entries.nuway.apiKey` in `openclaw.json`).
 
 ## Calling the API
@@ -40,7 +40,7 @@ Rules:
 - Customer text can be in any language. Quote it as written and explain it in the owner's language.
 - Limit: 60 requests per minute per company.
 
-Errors: `401` key wrong or revoked (make a new one in Settings, API). `402` out of credit (the owner tops up in Billing). `404` not found or another company's. `422` a bad parameter, `detail` says which. `429` too many requests, wait a minute.
+Errors: `401` key wrong or revoked (make a new one in Integration, API Key). `402` out of credit (the owner tops up in Billing). `404` not found or another company's. `422` a bad parameter, `detail` says which. `429` too many requests, wait a minute.
 
 ## Leads
 
