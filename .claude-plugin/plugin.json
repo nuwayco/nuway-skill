@@ -1,7 +1,7 @@
 {
   "name": "nuway",
-  "version": "1.0.1",
-  "description": "NUWAY is the fast, human-sounding AI front desk: it answers calls, chat, SMS, email, WhatsApp and Instagram in 30+ languages, answers only from your own knowledge, books real meetings and scores every lead. This plugin gives your agent all of it: 24 tools over NUWAY's hosted MCP server plus the NUWAY skill.",
+  "version": "1.0.2",
+  "description": "NUWAY is the human-sounding AI front desk that responds in under a second: it answers calls, chat, SMS, email, WhatsApp and Instagram in 30+ languages, answers only from your own knowledge, books real meetings and scores every lead. This plugin gives your agent all of it: 24 tools over NUWAY's hosted MCP server plus the NUWAY skill.",
   "author": {
     "name": "NUWAY",
     "email": "contact@nuway.co",

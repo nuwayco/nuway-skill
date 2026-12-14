@@ -2,11 +2,11 @@
 
 **The AI front desk that sounds like your best employee: fast, natural, and right.**
 
-[NUWAY](https://nuway.co) answers your customers' calls, chats, texts and emails in seconds, in 30+ languages, and turns them into booked meetings and qualified leads. This skill and plugin put it inside your agent: ask from Telegram, WhatsApp or wherever you talk to OpenClaw how your business is doing, and act on it.
+[NUWAY](https://nuway.co) answers your customers' calls, chats, texts and emails in 30+ languages, responding in under a second, and turns them into booked meetings and qualified leads. This skill and plugin put it inside your agent: ask from Telegram, WhatsApp or wherever you talk to OpenClaw how your business is doing, and act on it.
 
 ## Fast and human on every call
 
-- **Real-time voice.** Streaming speech in and out, so replies come in seconds, not after an awkward pause.
+- **Responds in under a second.** Streaming speech in and out: callers hear NUWAY respond in less than a second after they stop talking, never an awkward pause.
 - **Talks like a person.** A natural "right", "okay" or "got it" as the caller finishes, warm hand-offs between specialists, and no robotic scripts.
 - **Never leaves anyone in silence.** When a question needs a lookup, NUWAY tells the caller what it is checking while it works.
 - **Lets people interrupt.** Callers can cut in at any time, the way they would with a person.
