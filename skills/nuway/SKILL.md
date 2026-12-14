@@ -1,6 +1,6 @@
 ---
 name: nuway
-description: NUWAY is the human-sounding AI front desk that responds in under a second. It answers calls, chat, SMS, email, WhatsApp and Instagram in 30+ languages, books real meetings and scores every lead. Ask your agent for today's leads and hot prospects, conversation summaries, questions your AI could not answer, booked meetings and free slots, or test-chat your AI. Needs a NUWAY account and its API key.
+description: NUWAY is the human-sounding AI front desk that responds in 600 ms. It answers calls, chat, SMS, email, WhatsApp and Instagram in 30+ languages, books real meetings and scores every lead. Ask your agent for today's leads and hot prospects, conversation summaries, questions your AI could not answer, booked meetings and free slots, or test-chat your AI. Needs a NUWAY account and its API key.
 homepage: https://nuway.co
 metadata:
   {
