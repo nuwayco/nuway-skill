@@ -1,5 +1,5 @@
 interface:
   display_name: NUWAY
-  short_description: Leads, conversations, unanswered questions and meetings from your NUWAY AI front desk.
+  short_description: The fast, human-sounding AI front desk in 30+ languages. Your leads, calls, chats and meetings, from your agent.
   icon_small: assets/icon.jpg
   icon_large: assets/icon.jpg

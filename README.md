@@ -1,6 +1,22 @@
 # NUWAY for OpenClaw
 
-Your [NUWAY](https://nuway.co) AI front desk, inside your agent. Ask from Telegram, WhatsApp or wherever you talk to OpenClaw how your business's calls, chats and leads are doing, and act on them.
+**The AI front desk that sounds like your best employee: fast, natural, and right.**
+
+[NUWAY](https://nuway.co) answers your customers' calls, chats, texts and emails in seconds, in 30+ languages, and turns them into booked meetings and qualified leads. This skill and plugin put it inside your agent: ask from Telegram, WhatsApp or wherever you talk to OpenClaw how your business is doing, and act on it.
+
+## Fast and human on every call
+
+- **Real-time voice.** Streaming speech in and out, so replies come in seconds, not after an awkward pause.
+- **Talks like a person.** A natural "right", "okay" or "got it" as the caller finishes, warm hand-offs between specialists, and no robotic scripts.
+- **Never leaves anyone in silence.** When a question needs a lookup, NUWAY tells the caller what it is checking while it works.
+- **Lets people interrupt.** Callers can cut in at any time, the way they would with a person.
+
+## Smart, and accurate
+
+- **Answers from your business, not from guesswork.** NUWAY is trained on your website, documents and FAQs. When it does not know, it says so in the customer's language and flags the question for you, instead of inventing an answer.
+- **Checks itself before it promises.** It will not tell a customer a meeting is booked or a message is sent unless it actually happened.
+- **Keeps your knowledge clean.** New training material is checked against what NUWAY already knows, and contradictions are held for you to resolve.
+- **Understands what customers mean.** Every conversation is scored from what the customer actually said, so "just looking" and "ready to buy" never land in the same pile.
 
 ## Why NUWAY
 

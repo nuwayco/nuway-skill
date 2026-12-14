@@ -1,6 +1,6 @@
 ---
 name: nuway
-description: Check on your NUWAY AI front desk (calls, chat, SMS, email in 30+ languages). Today's leads and hot prospects, customer conversations with summaries, questions the AI could not answer, booked meetings, free slots, and a test chat with your AI. Needs a NUWAY account and its API key.
+description: NUWAY is the fast, human-sounding AI front desk that answers calls, chat, SMS, email, WhatsApp and Instagram in 30+ languages, books real meetings and scores every lead. Ask your agent for today's leads and hot prospects, conversation summaries, questions your AI could not answer, booked meetings and free slots, or test-chat your AI. Needs a NUWAY account and its API key.
 homepage: https://nuway.co
 metadata:
   {
