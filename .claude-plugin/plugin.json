@@ -1,0 +1,9 @@
+{
+  "name": "nuway",
+  "version": "1.0.0",
+  "description": "Run your NUWAY AI front desk from your agent: leads, conversations on every channel, unanswered questions, meetings, knowledge and AI sales-call campaigns. 24 tools over NUWAY's hosted MCP server plus the NUWAY skill.",
+  "author": { "name": "NUWAY", "email": "contact@nuway.co", "url": "https://nuway.co" },
+  "homepage": "https://nuway.co",
+  "repository": "https://github.com/nuwayco/nuway-skill",
+  "keywords": ["crm", "customer-support", "sales", "voice-agent", "receptionist", "leads", "scheduling", "mcp"]
+}

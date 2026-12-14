@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "nuway": {
+      "type": "http",
+      "url": "https://ai.nuway.co/mcp",
+      "headers": {
+        "Authorization": "Bearer ${NUWAY_API_KEY}"
+      }
+    }
+  }
+}
