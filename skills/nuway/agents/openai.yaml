@@ -1,0 +1,5 @@
+interface:
+  display_name: NUWAY
+  short_description: Leads, conversations, unanswered questions and meetings from your NUWAY AI front desk.
+  icon_small: assets/icon.jpg
+  icon_large: assets/icon.jpg
