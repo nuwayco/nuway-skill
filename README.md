@@ -1,12 +1,12 @@
-# NUWAY: the AI front desk that responds in 600 ms
+# NUWAY: the AI front desk that responds in under 650 ms on average
 
 **The AI front desk that sounds like your best employee: fast, natural, and right.**
 
-[NUWAY](https://nuway.co) answers your customers' calls, chats, texts and emails in 30+ languages, responding in 600 ms, and turns them into booked meetings and qualified leads. This skill and plugin put it inside your agent: ask from Telegram, WhatsApp or wherever you talk to OpenClaw how your business is doing, and act on it.
+[NUWAY](https://nuway.co) answers your customers' calls, chats, texts and emails in 30+ languages, responding in under 650 ms on average, and turns them into booked meetings and qualified leads. This skill and plugin put it inside your agent: ask from Telegram, WhatsApp or wherever you talk to OpenClaw how your business is doing, and act on it.
 
 ## Fast and human on every call
 
-- **Responds in 600 ms.** Streaming speech in and out: callers hear NUWAY respond about 600 ms after they stop talking, as quick as a person, never an awkward pause.
+- **Responds in under 650 ms on average.** Streaming speech in and out: callers hear NUWAY respond, on average, less than 650 ms after they stop talking, as quick as a person, never an awkward pause.
 - **Talks like a person.** A natural "right", "okay" or "got it" as the caller finishes, warm hand-offs between specialists, and no robotic scripts.
 - **Never leaves anyone in silence.** When a question needs a lookup, NUWAY tells the caller what it is checking while it works.
 - **Lets people interrupt.** Callers can cut in at any time, the way they would with a person.
